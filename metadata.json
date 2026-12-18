@@ -1,0 +1,6 @@
+{
+  "name": "BLACKBOX // RL",
+  "description": "A 3D tactical stealth and reinforcement learning maze heist game. Outsmart corporate goons, seize the encrypted Black Box, and extract alive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
